@@ -7,18 +7,17 @@ this is the github home of Keel HQ, the operations OS for direct-to-consumer bra
 Keel HQ is a project of Lindahl Studios, a small ecom focused development studio building great digital experiences:
 
 ## Links
-- Rainier Watch (https://rainierwatch.com) — a bootstrapped DTC watch brand i run out of the pacific northwest. the testbed for  Keel HQ and the reason it exists in the first place.
-- Lindahl Studios (https://lindahlstudios.com) — shopify design + development for other DTC brands operating at small scale.   
+- Rainier Watch (https://rainierwatch.com) — a bootstrapped DTC ecom brand i run out of the pacific northwest. the testbed for  Keel HQ and the reason it exists in the first place.
+- Lindahl Studios (https://lindahlstudios.com) — shopify design + development for other DTC brands.   
 - Keel HQ (https://keelhq.io) — the operations layer that pulls it all together.
 
 ## // in this org
 
-most repos here are private — they run a real watch brand and the ops platform that came out of it. the public ones:
-
+most repos here are private. KeelHQ is currently in private beta with a public launch coming at some point.
 
 ## // colophon
 
-not vc-funded saas. just an operator who got tired of bouncing between 14 tabs and built one tool to replace them. if any of this   resonates, the launch waitlist is at https://keelhq.io.
+not vc-funded saas. just an operator who got tired of bouncing between 14 tabs and built one tool to replace them. if any of this resonates, the launch waitlist is at https://keelhq.io.
 
 47.6062°N · 122.3321°W
 // stay on course. know every position.
